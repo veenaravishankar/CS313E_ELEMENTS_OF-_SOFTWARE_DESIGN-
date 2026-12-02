@@ -1,0 +1,39 @@
+def relax(u, v, weight, distance, predecessor):
+    pass
+
+
+def bellman_ford(graph, source):
+    pass
+
+graph = {
+    "s": [
+        ("t", 6),
+        ("y", 7),
+    ],
+    "t": [
+        ("x", 5),
+        ("y", 8),
+        ("z", -4),
+    ],
+    "x": [
+        ("t", -2),
+    ],
+    "y": [
+        ("x", -3),
+        ("z", 9),
+    ],
+    "z": [
+        ("s", 2),
+        ("x", 7),
+    ],
+}
+
+success, distance, predecessor = bellman_ford(graph, "s")
+
+print(success)
+
+if success:
+    print(distance)
+    print(predecessor)
+else:
+    print("A negative-weight cycle is reachable from the source.")
